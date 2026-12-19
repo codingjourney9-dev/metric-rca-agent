@@ -43,6 +43,7 @@ def get_llm():
         timeout=30,
         max_retries=1,
         google_api_key=keys[key_idx],
+        vertexai=True,
     ).bind_tools(ALL_TOOLS)
 
 
