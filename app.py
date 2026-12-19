@@ -1,11 +1,20 @@
 import json
 import os
+import subprocess
+import sys
 import time
 import pandas as pd
 import streamlit as st
 from agent.graph import investigate
 
 st.set_page_config(page_title="Metric RCA Agent", layout="wide")
+
+@st.cache_resource
+def init_db():
+    subprocess.run([sys.executable, "-m", "data.generate_data"], check=True)
+
+init_db()
+
 st.title("Autonomous Metric RCA Agent")
 st.caption("LangGraph + DuckDB statistical root-cause analysis for conversion rate anomalies")
 
