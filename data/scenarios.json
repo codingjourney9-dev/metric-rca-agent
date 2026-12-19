@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1,
+    "type": "bug",
+    "filters": {
+      "device": "iOS",
+      "app_version": "v4.2"
+    },
+    "drop": 0.45,
+    "desc": "iOS v4.2 crash"
+  },
+  {
+    "id": 2,
+    "type": "bug",
+    "filters": {
+      "payment_method": "UPI",
+      "geo": "IN"
+    },
+    "drop": 0.4,
+    "desc": "India UPI failure"
+  },
+  {
+    "id": 3,
+    "type": "bug",
+    "filters": {
+      "device": "Android",
+      "payment_method": "Card"
+    },
+    "drop": 0.35,
+    "desc": "Android Card timeout"
+  },
+  {
+    "id": 4,
+    "type": "bug",
+    "filters": {
+      "geo": "DE",
+      "payment_method": "NetBanking"
+    },
+    "drop": 0.5,
+    "desc": "DE NetBanking outage"
+  },
+  {
+    "id": 5,
+    "type": "bug",
+    "filters": {
+      "channel": "Email",
+      "user_tier": "New"
+    },
+    "drop": 0.38,
+    "desc": "New user email link broken"
+  },
+  {
+    "id": 6,
+    "type": "bug",
+    "filters": {
+      "device": "Web",
+      "geo": "US"
+    },
+    "drop": 0.3,
+    "desc": "US Web checkout error"
+  },
+  {
+    "id": 7,
+    "type": "bug",
+    "filters": {
+      "app_version": "v4.0",
+      "payment_method": "Wallet"
+    },
+    "drop": 0.42,
+    "desc": "v4.0 Wallet token bug"
+  },
+  {
+    "id": 8,
+    "type": "bug",
+    "filters": {
+      "geo": "UK",
+      "device": "iOS"
+    },
+    "drop": 0.35,
+    "desc": "UK iOS payment bug"
+  },
+  {
+    "id": 9,
+    "type": "bug",
+    "filters": {
+      "channel": "Referral",
+      "device": "Android"
+    },
+    "drop": 0.4,
+    "desc": "Android referral link bug"
+  },
+  {
+    "id": 10,
+    "type": "bug",
+    "filters": {
+      "user_tier": "Returning",
+      "app_version": "v4.2"
+    },
+    "drop": 0.32,
+    "desc": "v4.2 saved card bug"
+  },
+  {
+    "id": 11,
+    "type": "bug",
+    "filters": {
+      "payment_method": "UPI"
+    },
+    "drop": 0.3,
+    "desc": "Global UPI degradation"
+  },
+  {
+    "id": 12,
+    "type": "bug",
+    "filters": {
+      "app_version": "v4.2"
+    },
+    "drop": 0.25,
+    "desc": "Bad v4.2 release"
+  },
+  {
+    "id": 13,
+    "type": "bug",
+    "filters": {
+      "geo": "US"
+    },
+    "drop": 0.22,
+    "desc": "US gateway latency"
+  },
+  {
+    "id": 14,
+    "type": "bug",
+    "filters": {
+      "device": "Web"
+    },
+    "drop": 0.28,
+    "desc": "Web frontend regression"
+  },
+  {
+    "id": 15,
+    "type": "simpsons_paradox",
+    "shift_col": "device",
+    "shift_val": "Web",
+    "desc": "Traffic shifted to Web"
+  },
+  {
+    "id": 16,
+    "type": "simpsons_paradox",
+    "shift_col": "channel",
+    "shift_val": "Paid_Ads",
+    "desc": "Paid_Ads traffic surge"
+  },
+  {
+    "id": 17,
+    "type": "simpsons_paradox",
+    "shift_col": "user_tier",
+    "shift_val": "New",
+    "desc": "New user traffic surge"
+  },
+  {
+    "id": 18,
+    "type": "false_alarm",
+    "desc": "Random noise"
+  },
+  {
+    "id": 19,
+    "type": "false_alarm",
+    "desc": "Random noise"
+  },
+  {
+    "id": 20,
+    "type": "false_alarm",
+    "desc": "Random noise"
+  }
+]
